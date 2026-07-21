@@ -16,9 +16,135 @@
   {
     "objectID": "adelf.html",
     "href": "adelf.html",
-    "title": "ADELF EPITER 2026",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
     "section": "",
-    "text": "Forthcoming"
+    "text": "NotePoster presentation\n\n\n\nADELF EPITER 2026 - Poster P2.28 - 23 July 2026, 14:00 to 14:30"
+  },
+  {
+    "objectID": "adelf.html#expert-based-design",
+    "href": "adelf.html#expert-based-design",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "2.1 Expert-based design",
+    "text": "2.1 Expert-based design\nCountermeasures and epidemic scenarios were first identified using a RAND/UCLA Appropriateness Method.\nExperts identified four broad families of infectious diseases at risk of emergence:\n\nviral respiratory diseases\nvector-borne diseases and other zoonoses\nfood- and water-borne diseases\nsexually transmitted infection\n\nExperts also rated the appropriateness of potential countermeasures for each scenario on a scale from 1 to 9. This preliminary expert assessment informed both the list of countermeasures presented to respondents and their expected effects on hospital occupancy."
+  },
+  {
+    "objectID": "adelf.html#portfolio-choice-experiment",
+    "href": "adelf.html#portfolio-choice-experiment",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "2.2 Portfolio-choice experiment",
+    "text": "2.2 Portfolio-choice experiment\nWe designed a set of preference-elicitation tasks in which respondents composed portfolios of public-health countermeasures.\nHospital occupancy was initially projected at 100% in the benchmark task. Selecting countermeasures reduced projected hospital occupancy according to their expected epidemiological effects.\nRespondents were required to reduce projected hospital occupancy to 60% or below before validating their portfolio.\nDepending on the experimental condition, respondents could either:\n\nchoose whether to include or exclude each countermeasure; or\nchoose both whether to include it and its level of implementation.\n\nImplementation levels ranged from recommendations targeted at vulnerable groups to mandatory measures with enforcement mechanisms.\nThe experiment was conducted with a sample representative of the French population, comprising 4,166 respondents.\n\n\n\nExplanation given to the respondent before the graded respiratory choice task\n\n\n\n\n\nExample of the respiratory graded portfolio-choice task"
+  },
+  {
+    "objectID": "adelf.html#epidemic-scenario",
+    "href": "adelf.html#epidemic-scenario",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "3.1 Epidemic scenario",
+    "text": "3.1 Epidemic scenario\nEach respondent completed two policy-simulation tasks. The first task always concerned an emerging viral respiratory disease. For the second task, respondents were randomly assigned to one of three additional epidemic scenarios:\n\nvector-borne disease: 50%;\nfood- and water-borne disease: 25%;\nsexually transmitted infection: 25%."
+  },
+  {
+    "objectID": "adelf.html#graded-and-non-graded-choices",
+    "href": "adelf.html#graded-and-non-graded-choices",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "3.2 Graded and non-graded choices",
+    "text": "3.2 Graded and non-graded choices\nIn the respiratory-disease task, respondents were randomly assigned to one of two versions:\n\ngraded version: respondents selected both the countermeasure and its implementation level\nnon-graded version: respondents only decided whether each countermeasure should be included\n\nApproximately 70% of respondents completed the graded respiratory task and 30% completed the non-graded version. The second epidemic task was always graded."
+  },
+  {
+    "objectID": "adelf.html#benchmark-stress-and-uncertainty-framings",
+    "href": "adelf.html#benchmark-stress-and-uncertainty-framings",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "3.3 Benchmark, stress, and uncertainty framings",
+    "text": "3.3 Benchmark, stress, and uncertainty framings\nThe respiratory task also included three experimental framings.\n\nBenchmark: In the benchmark condition, projected hospital occupancy started at 100%, with no additional framing.\nStress framing: In the stress framing, respondents were informed about the consequences of severe pressure on the healthcare system, including overcrowded emergency departments, the cancellation of scheduled procedures, and increased pressure on healthcare professionals. Projected hospital occupancy started at 140% rather than 100%.\nUncertainty framing: In the uncertainty condition, respondents first completed the benchmark task. They were then informed that the epidemiological effects of their selected portfolio were uncertain. Hospital occupancy was presented using an uncertainty interval of \\([\\widehat{H}-12.5,\\ \\widehat{H}+12.5]\\). Respondents could then retain or revise their initial portfolio."
+  },
+  {
+    "objectID": "adelf.html#local-and-national-implementation",
+    "href": "adelf.html#local-and-national-implementation",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "3.4 Local and national implementation",
+    "text": "3.4 Local and national implementation\nFor the vector-borne and food- and water-borne disease tasks, respondents were also randomly assigned to an implementation context.The selected countermeasures were described as being implemented either:locally, by local public authorities, or nationally, by the national government."
+  },
+  {
+    "objectID": "adelf.html#randomisation-of-epidemiological-effects",
+    "href": "adelf.html#randomisation-of-epidemiological-effects",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "3.5 Randomisation of epidemiological effects",
+    "text": "3.5 Randomisation of epidemiological effects\nTo distinguish preferences for the countermeasures themselves from preferences for their expected effectiveness, the marginal effect of each countermeasure was experimentally varied. For each countermeasure, respondents were assigned one of three possible effect levels:\n\na low effect, equal to 80% of the central expert-based estimate\nthe central expert-based estimat\na high effect, equal to 120% of the central estimate\n\nA reduced experimental design was constructed to minimise correlations between the effects assigned to different countermeasures while maintaining an approximately balanced distribution of low, central, and high effects. Each respondent was randomly assigned to one row of this experimental design per PVE task."
+  },
+  {
+    "objectID": "adelf.html#portfolios-as-choice-alternatives",
+    "href": "adelf.html#portfolios-as-choice-alternatives",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "4.1 Portfolios as choice alternatives",
+    "text": "4.1 Portfolios as choice alternatives\nThe unit of analysis is the complete portfolio, rather than each countermeasure considered independently. Let \\(c\\) denote a feasible portfolio and let \\(\\mathcal{C}_h\\) denote the set of portfolios satisfying the hospital-occupancy constraint:\n\\[\n\\mathcal{C}_h\n=\n\\left\\{\nc:H_c\\leq 60\n\\right\\},\n\\]\nwhere \\(H_c\\) is the projected hospital occupancy associated with portfolio \\(c\\). We assume that respondent \\(i\\) selects the feasible portfolio that provides the highest utility."
+  },
+  {
+    "objectID": "adelf.html#distance-below-the-threshold",
+    "href": "adelf.html#distance-below-the-threshold",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "4.2 Distance below the threshold",
+    "text": "4.2 Distance below the threshold\nIndividuals may differ in their willingness to reduce hospital occupancy further than required.We therefore define the distance below the validation threshold as:\n\\[\ns_c = 60-H_c.\n\\]\nA value of \\(s_c=0\\) indicates that the portfolio reaches the required threshold exactly. Larger values indicate that the portfolio reduces hospital occupancy further below the threshold. Because the marginal utility of additional reductions may be nonlinear, the main specification includes both a linear and a quadratic term for this distance."
+  },
+  {
+    "objectID": "adelf.html#utility-specification",
+    "href": "adelf.html#utility-specification",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "4.3 Utility specification",
+    "text": "4.3 Utility specification\nFor the non-graded task, the utility that respondent \\(i\\) derives from portfolio \\(c\\) is written as:\n\\[\nU_{ic}\n=\nV_{ic}+\\varepsilon_{ic}\n=\n\\sum_{j=1}^{J}\\beta_j x_{cj}\n+\n\\gamma_1s_c\n+\n\\gamma_2s_c^2\n+\n\\varepsilon_{ic},\n\\]\nwhere:\n\n\\(x_{cj}=1\\) when countermeasure \\(j\\) is included in portfolio \\(c\\)\n\\(\\beta_j\\) captures the contribution of countermeasure \\(j\\) to portfolio utility\n\\(s_c\\) measures the distance below the hospital-occupancy threshold\n\nFor graded tasks, the model includes separate indicators for each implementation level:\n\\[\nU_{ic}\n=\n\\sum_{j=1}^{J}\n\\sum_{l=1}^{L_j}\n\\beta_{jl}x_{cjl}\n+\n\\gamma_1s_c\n+\n\\gamma_2s_c^2\n+\n\\varepsilon_{ic},\n\\]\nusing “countermeasure not included” as the reference category."
+  },
+  {
+    "objectID": "adelf.html#choice-probabilities",
+    "href": "adelf.html#choice-probabilities",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "4.4 Choice probabilities",
+    "text": "4.4 Choice probabilities\nAssuming that the error terms follow an independent type-I extreme-value distribution, the probability that respondent \\(i\\) selects portfolio \\(c\\) takes the multinomial-logit form:\n\\[\nP(c_i=c)\n=\n\\frac{\\exp(V_{ic})}\n{\\displaystyle\\sum_{c'\\in\\mathcal{C}_h}\\exp(V_{ic'})}.\n\\]\nThe models are estimated separately for each epidemic scenario and experimental version."
+  },
+  {
+    "objectID": "adelf.html#interpretation",
+    "href": "adelf.html#interpretation",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "4.5 Interpretation",
+    "text": "4.5 Interpretation\nThe coefficients should be interpreted as conditional preferences.\n\n\\(\\beta_j &gt;0\\): A positive coefficient indicates that including the countermeasure or implementation level increases the utility of the portfolio, after accounting for its effect on projected hospital occupancy.\n\\(\\beta_j &lt;0\\):A negative coefficient indicates that the countermeasure decreases portfolio utility relative to the reference category.\n\nThe estimates therefore capture preferences for the nature and implementation of a countermeasure."
+  },
+  {
+    "objectID": "adelf.html#respiratory-diseases",
+    "href": "adelf.html#respiratory-diseases",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "5.1 Respiratory diseases",
+    "text": "5.1 Respiratory diseases\n\n5.1.1 Non-graded task\n\n\n\n\n\nEstimated preferences for countermeasures in the event of a respiratory disease outbreak (non-graded task)\n\n\n\n\n\n\n5.1.2 Graded task\n\n\n\n\n\nEstimated preferences for countermeasures in the event of a respiratory disease outbreak — graded task."
+  },
+  {
+    "objectID": "adelf.html#vector-borne-disease",
+    "href": "adelf.html#vector-borne-disease",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "5.2 Vector-borne disease",
+    "text": "5.2 Vector-borne disease\n\n\n\n\n\nEstimated preferences for countermeasures in the event of a vector-borne epidemic outbreak"
+  },
+  {
+    "objectID": "adelf.html#food-and-water-borne-diseases",
+    "href": "adelf.html#food-and-water-borne-diseases",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "5.3 Food and water-borne diseases",
+    "text": "5.3 Food and water-borne diseases\n\n\n\n\n\nEstimated preferences for countermeasures in the event of a food and water-borne epidemic outbreak"
+  },
+  {
+    "objectID": "adelf.html#sti",
+    "href": "adelf.html#sti",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "5.4 STI",
+    "text": "5.4 STI\n\n\n\n\n\nEstimated preferences for countermeasures in the event of a STI epidemic outbreak"
+  },
+  {
+    "objectID": "adelf.html#authors",
+    "href": "adelf.html#authors",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "8.1 Authors",
+    "text": "8.1 Authors\nAntoine Lacombe (CA), Marlène Guillon, Yandai Guindo, Pierre Verger, Jonathan Sicsic, François Alla, Jocelyn Raude, Leonard Heyerdahl, Judith Mueller, Elisabeth Botelho-Nevers and Bruno Ventelou.\nACME Project - ANRS MIE - PEPR France 2030 (PI: Prof. J. E. Mueller, SPF, EHESP, Institut Pasteur)"
+  },
+  {
+    "objectID": "adelf.html#contact",
+    "href": "adelf.html#contact",
+    "title": "Using policy simulation games to better prepare epidemic-response strategies",
+    "section": "8.2 Contact",
+    "text": "8.2 Contact\nAntoine Lacombe - Postdoctoral researcher - Aix-Marseille School of Economics (AMU) - antoine.lacombe@univ-amu.fr"
   },
   {
     "objectID": "pub.html",
